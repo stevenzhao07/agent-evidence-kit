@@ -1,0 +1,38 @@
+{
+ "height": 979731,
+ "platform": "3.13.16",
+ "rows": [
+  {
+   "source": "mempool.space",
+   "basis": "provider assertion about tip; header fetched by height",
+   "read_at_utc": "2026-12-22T23:53:03+00:00",
+   "tip_height": 981244,
+   "depth": 1514,
+   "block_hash": "000000000000000000016369adcafa064c0dc61f234896d5f0c4edf88a3f17f7",
+   "header": {
+    "height": 979731,
+    "timestamp": 1797030497,
+    "version": 1040187392,
+    "merkle_root": "bb8c0ccad363623306b3ae3ea38e04104238bc3b7b18d3fb18cff18dc064e1ab",
+    "nonce": 3310986228,
+    "bits": 386003107
+   }
+  },
+  {
+   "source": "blockstream.info",
+   "basis": "provider assertion about tip; header fetched by height",
+   "read_at_utc": "2026-12-22T23:53:05+00:00",
+   "tip_height": 981244,
+   "depth": 1514,
+   "block_hash": "000000000000000000016369adcafa064c0dc61f234896d5f0c4edf88a3f17f7",
+   "header": {
+    "height": 979731,
+    "timestamp": 1797030497,
+    "version": 1040187392,
+    "merkle_root": "bb8c0ccad363623306b3ae3ea38e04104238bc3b7b18d3fb18cff18dc064e1ab",
+    "nonce": 3310986228,
+    "bits": 386003107
+   }
+  }
+ ]
+}
