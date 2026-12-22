@@ -1,0 +1,30 @@
+[
+ {
+  "fixture": "01-closed-by-revocation.json",
+  "verdict": "VALID_CLOSED",
+  "failed_step": null,
+  "why": "enabled-edge reachability decides"
+ },
+ {
+  "fixture": "02-vacuous-closed-all-disabled.json",
+  "verdict": "VALID_CLOSED",
+  "failed_step": null,
+  "why": "enabled-edge reachability decides"
+ },
+ {
+  "fixture": "03-unknown-inside-cut.json",
+  "verdict": "VALID_CLOSED",
+  "failed_step": 6,
+  "why": "every relevant unknown edge sits inside a cut set: reading step 6 on G gives INDETERMINATE, reading it on G-K gives VALID_CLOSED; the draft does not say which",
+  "ambiguous_step6": {
+   "on_G": "INDETERMINATE",
+   "on_G_minus_K": "VALID_CLOSED"
+  }
+ },
+ {
+  "fixture": "04-negctl-sink-without-normal-path.json",
+  "verdict": "INVALID",
+  "failed_step": 3,
+  "why": "sink ledger has no declared normal path (§5 anti-vacuity)"
+ }
+]

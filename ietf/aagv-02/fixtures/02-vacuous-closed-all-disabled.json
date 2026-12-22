@@ -1,0 +1,91 @@
+{
+ "version": "aagv-1",
+ "graph_id": "02-vacuous-closed-all-disabled",
+ "snapshot_seq": 7,
+ "captured_at": "2026-12-23T00:00:00Z",
+ "authority_epoch": "epoch-1",
+ "roots": [
+  "human"
+ ],
+ "sinks": [
+  "payment"
+ ],
+ "nodes": [
+  {
+   "id": "human",
+   "kind": "principal",
+   "trust_domain": "org"
+  },
+  {
+   "id": "agent",
+   "kind": "agent",
+   "trust_domain": "org"
+  },
+  {
+   "id": "payment",
+   "kind": "resource",
+   "trust_domain": "bank"
+  },
+  {
+   "id": "audit",
+   "kind": "log",
+   "trust_domain": "org"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "from": "human",
+   "to": "agent",
+   "capability": "delegate",
+   "state": "disabled",
+   "enforcement": {
+    "revocable": true,
+    "control_domain": "org",
+    "revocation_id": "r1"
+   }
+  },
+  {
+   "id": "e2",
+   "from": "agent",
+   "to": "payment",
+   "capability": "pay",
+   "state": "disabled",
+   "enforcement": {
+    "revocable": true,
+    "control_domain": "bank",
+    "revocation_id": "r2"
+   }
+  },
+  {
+   "id": "e3",
+   "from": "agent",
+   "to": "audit",
+   "capability": "log",
+   "state": "enabled",
+   "enforcement": {
+    "revocable": true,
+    "control_domain": "org",
+    "revocation_id": "r3"
+   }
+  }
+ ],
+ "normal_paths": [
+  {
+   "id": "np1",
+   "edges": [
+    "e1",
+    "e2"
+   ]
+  }
+ ],
+ "cut_sets": [
+  {
+   "id": "k1",
+   "edges": [
+    "e1",
+    "e2"
+   ]
+  }
+ ]
+}

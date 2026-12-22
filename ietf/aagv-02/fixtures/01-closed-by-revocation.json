@@ -1,0 +1,73 @@
+{
+ "version": "aagv-1",
+ "graph_id": "01-closed-by-revocation",
+ "snapshot_seq": 7,
+ "captured_at": "2026-12-23T00:00:00Z",
+ "authority_epoch": "epoch-1",
+ "roots": [
+  "human"
+ ],
+ "sinks": [
+  "payment"
+ ],
+ "nodes": [
+  {
+   "id": "human",
+   "kind": "principal",
+   "trust_domain": "org"
+  },
+  {
+   "id": "agent",
+   "kind": "agent",
+   "trust_domain": "org"
+  },
+  {
+   "id": "payment",
+   "kind": "resource",
+   "trust_domain": "bank"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "from": "human",
+   "to": "agent",
+   "capability": "delegate",
+   "state": "enabled",
+   "enforcement": {
+    "revocable": true,
+    "control_domain": "org",
+    "revocation_id": "r1"
+   }
+  },
+  {
+   "id": "e2",
+   "from": "agent",
+   "to": "payment",
+   "capability": "pay",
+   "state": "disabled",
+   "enforcement": {
+    "revocable": true,
+    "control_domain": "bank",
+    "revocation_id": "r2"
+   }
+  }
+ ],
+ "normal_paths": [
+  {
+   "id": "np1",
+   "edges": [
+    "e1",
+    "e2"
+   ]
+  }
+ ],
+ "cut_sets": [
+  {
+   "id": "k1",
+   "edges": [
+    "e2"
+   ]
+  }
+ ]
+}
