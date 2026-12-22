@@ -1,0 +1,86 @@
+{
+ "platform": "Windows-11 10.0.22631 / Python 3.13.16",
+ "repo_commit": "ef3ec76",
+ "rows": [
+  {
+   "vector": "padding",
+   "file": "cases.json",
+   "committed_bytes": 13695,
+   "regen_bytes": 13695,
+   "committed_crlf": 0,
+   "regen_crlf": 0,
+   "identical": true,
+   "same_hashes_after_normalisation": true
+  },
+  {
+   "vector": "padding",
+   "file": "manifest.json",
+   "committed_bytes": 319,
+   "regen_bytes": 319,
+   "committed_crlf": 0,
+   "regen_crlf": 0,
+   "identical": true,
+   "same_hashes_after_normalisation": true
+  },
+  {
+   "vector": "padding",
+   "file": "README.md",
+   "committed_bytes": 3567,
+   "regen_bytes": 3567,
+   "committed_crlf": 0,
+   "regen_crlf": 0,
+   "identical": true,
+   "same_hashes_after_normalisation": true
+  },
+  {
+   "vector": "padding",
+   "file": "SHA256SUMS",
+   "committed_bytes": 233,
+   "regen_bytes": 236,
+   "committed_crlf": 0,
+   "regen_crlf": 3,
+   "identical": false,
+   "same_hashes_after_normalisation": false
+  },
+  {
+   "vector": "retention",
+   "file": "cases.json",
+   "committed_bytes": 6736,
+   "regen_bytes": 6736,
+   "committed_crlf": 0,
+   "regen_crlf": 0,
+   "identical": true,
+   "same_hashes_after_normalisation": true
+  },
+  {
+   "vector": "retention",
+   "file": "manifest.json",
+   "committed_bytes": 321,
+   "regen_bytes": 321,
+   "committed_crlf": 0,
+   "regen_crlf": 0,
+   "identical": true,
+   "same_hashes_after_normalisation": true
+  },
+  {
+   "vector": "retention",
+   "file": "README.md",
+   "committed_bytes": 2639,
+   "regen_bytes": 2639,
+   "committed_crlf": 0,
+   "regen_crlf": 0,
+   "identical": true,
+   "same_hashes_after_normalisation": true
+  },
+  {
+   "vector": "retention",
+   "file": "SHA256SUMS",
+   "committed_bytes": 233,
+   "regen_bytes": 236,
+   "committed_crlf": 0,
+   "regen_crlf": 3,
+   "identical": false,
+   "same_hashes_after_normalisation": false
+  }
+ ]
+}

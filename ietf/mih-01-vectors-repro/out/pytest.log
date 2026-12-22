@@ -1,0 +1,45 @@
+F....................sssssssssssssssss.................................. [ 75%]
+F.......................                                                 [100%]
+================================== FAILURES ===================================
+_____________ test_generator_reproduces_every_file_byte_for_byte ______________
+
+tmp_path = WindowsPath('C:/Users/Administrator/AppData/Local/Temp/pytest-of-Administrator/pytest-895/test_generator_reproduces_ever0')
+
+    def test_generator_reproduces_every_file_byte_for_byte(tmp_path):
+        for name in HAND_WRITTEN:
+            shutil.copyfile(VECTORS / name, tmp_path / name)
+        subprocess.run([sys.executable, str(GENERATOR), "--out", str(tmp_path)], check=True)
+        committed = sorted(p.name for p in VECTORS.iterdir() if p.is_file())
+        assert committed == sorted(p.name for p in tmp_path.iterdir() if p.is_file())
+        for name in committed:
+>           assert (tmp_path / name).read_bytes() == (VECTORS / name).read_bytes(), name
+E           AssertionError: SHA256SUMS
+E           assert b'07a08371524...README.md\r\n' == b'440ee229d96...nifest.json\n'
+E             
+E             At index 0 diff: b'0' != b'4'
+E             Use -v to get more diff
+
+python\tests\test_evidence_layer_padding_vectors.py:72: AssertionError
+_____________ test_generator_reproduces_every_file_byte_for_byte ______________
+
+tmp_path = WindowsPath('C:/Users/Administrator/AppData/Local/Temp/pytest-of-Administrator/pytest-895/test_generator_reproduces_ever1')
+
+    def test_generator_reproduces_every_file_byte_for_byte(tmp_path):
+        for name in HAND_WRITTEN:
+            shutil.copyfile(VECTORS / name, tmp_path / name)
+        subprocess.run([sys.executable, str(GENERATOR), "--out", str(tmp_path)], check=True)
+        committed = sorted(p.name for p in VECTORS.iterdir() if p.is_file())
+        assert committed == sorted(p.name for p in tmp_path.iterdir() if p.is_file())
+        for name in committed:
+>           assert (tmp_path / name).read_bytes() == (VECTORS / name).read_bytes(), name
+E           AssertionError: SHA256SUMS
+E           assert b'3c09c8740bc...README.md\r\n' == b'bd98850ddbd...nifest.json\n'
+E             
+E             At index 0 diff: b'3' != b'b'
+E             Use -v to get more diff
+
+python\tests\test_evidence_layer_retention_vectors.py:54: AssertionError
+=========================== short test summary info ===========================
+FAILED python\tests\test_evidence_layer_padding_vectors.py::test_generator_reproduces_every_file_byte_for_byte
+FAILED python\tests\test_evidence_layer_retention_vectors.py::test_generator_reproduces_every_file_byte_for_byte
+2 failed, 77 passed, 17 skipped in 0.49s
