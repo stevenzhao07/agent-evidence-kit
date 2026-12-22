@@ -1,0 +1,48 @@
+[
+ {
+  "fixture": "01-pass-clean.json",
+  "qualifies": true,
+  "because": {
+   "why": "all §8.1 conditions met"
+  },
+  "observations": {}
+ },
+ {
+  "fixture": "02-empty-evidence-pass.json",
+  "qualifies": true,
+  "because": {
+   "why": "all §8.1 conditions met"
+  },
+  "observations": {
+   "empty_evidence": "status=pass with an empty evidence array satisfies §8.1 as written; §5.1 forbids the issuer from emitting it, but the verifier pseudocode never looks"
+  }
+ },
+ {
+  "fixture": "03-superseded-by-fail.json",
+  "qualifies": true,
+  "because": {
+   "why": "all §8.1 conditions met"
+  },
+  "observations": {
+   "superseded": "a successor exists (urn:uuid:0000-0000-0000-0000-000000000002, status=fail) and §8.1 never consults it; append-only gives auditors history, not the authorization path"
+  }
+ },
+ {
+  "fixture": "04-negctl-fail-status.json",
+  "qualifies": false,
+  "because": {
+   "verdict": "FAIL",
+   "step": 8,
+   "why": "status exposed without rewriting"
+  }
+ },
+ {
+  "fixture": "05-negctl-indeterminate.json",
+  "qualifies": false,
+  "because": {
+   "verdict": "INDETERMINATE",
+   "step": 8,
+   "why": "status exposed without rewriting"
+  }
+ }
+]

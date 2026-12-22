@@ -1,0 +1,7 @@
+{
+ "digest": "ACTION_DIGEST",
+ "claim_digest": "CLAIM_DIGEST",
+ "accepts_profile": true,
+ "trusts_issuer": true,
+ "local_policy_accepts": true
+}

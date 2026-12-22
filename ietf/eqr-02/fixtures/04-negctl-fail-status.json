@@ -1,0 +1,35 @@
+{
+ "version": "1",
+ "receipt_id": "urn:uuid:6ac9f8f0-30e1-4b4c-a142-9f5cb5ad58f1",
+ "issuer": "https://qualifier.example",
+ "issued_at": "2026-12-22T23:50:00Z",
+ "expires_at": "2026-12-23T00:05:00Z",
+ "profile": {
+  "id": "https://example.org/profiles/invoice-overdue/v1",
+  "hash_alg": "sha-256",
+  "digest": "PROFILE_DIGEST"
+ },
+ "claim": {
+  "id": "urn:example:claim:invoice-8472-overdue",
+  "hash_alg": "sha-256",
+  "digest": "CLAIM_DIGEST"
+ },
+ "context_digest": "CONTEXT_DIGEST",
+ "action_digest": "ACTION_DIGEST",
+ "evaluation": {
+  "status": "fail",
+  "requirements_satisfied": true,
+  "blocking_contradictions": []
+ },
+ "evidence": [
+  {
+   "class": "signed_invoice_record",
+   "hash_alg": "sha-256",
+   "digest": "EVIDENCE_DIGEST",
+   "fresh_until": "2026-12-23T00:05:00Z"
+  }
+ ],
+ "nonce": "t9mS6wqz2Dbf",
+ "supersedes": null,
+ "_signature_verified": true
+}
