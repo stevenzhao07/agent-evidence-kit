@@ -1,0 +1,6 @@
+tick,event,observer,side,subject,version,digest_ref,decision_ref
+4,version issued,issuer,source,agent-A,V1,sha256:a1c0ffee0000000000000000000000000000000000000000000000000000a1,DEC-2026-001
+6,version arrived,transport,link_arrival,agent-A,V1,sha256:a1c0ffee0000000000000000000000000000000000000000000000000000a1,DEC-2026-001
+8,version read at decision,receiver,relying_party,agent-A,V0,sha256:b0b0b0b000000000000000000000000000000000000000000000000000000b0,DEC-2026-001
+10,commitment scheduled,receiver,relying_party,agent-A,V0,sha256:b0b0b0b000000000000000000000000000000000000000000000000000000b0,DEC-2026-001
+15,observation window closed,receiver,relying_party,agent-A,V0,sha256:b0b0b0b000000000000000000000000000000000000000000000000000000b0,DEC-2026-001
