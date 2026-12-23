@@ -1,5 +1,4 @@
 # agent-evidence-kit
-[![Trust Score](https://img.shields.io/badge/Trust%20Score-80%2F100%20A-2ea44f.svg)](https://github.com/zhaoxinghua09-cell/skillgate)
 
 **Runnable reference implementations of two evidence-recording tools for agentic-AI governance: an ACS conformance verdict record (in-toto Statement v1) and an evidence-graded six-domain assessment engine. Both run offline on the Python standard library and emit machine-readable JSON evidence alongside a single-page human-readable HTML report.**
 
@@ -199,11 +198,21 @@ agent-evidence-kit/
 
 Apache-2.0，见 `LICENSE`。
 
-## Ecosystem / 生态闭环
+## Ecosystem / 生态闭环 · Ecosystem
 
-- [awesome-trusted-agents](https://github.com/zhaoxinghua09-cell/awesome-trusted-agents) — 四角度评分精选清单（生态榜单入口）
-- [skill-scorecard](https://github.com/zhaoxinghua09-cell/skill-scorecard) — 四角度评分引擎
-- [lgd-hub](https://github.com/zhaoxinghua09-cell/lgd-hub) — LGD 理论资产统一入口
-- [lgd-skill-marketplace](https://github.com/zhaoxinghua09-cell/lgd-skill-marketplace) — LGD 技能超市总目录
-- [governanceos](https://github.com/zhaoxinghua09-cell/governanceos) — 治理编排枢纽（SPEC→PLAN→GATE→AUDIT→EVO）
-- [skillgate](https://github.com/zhaoxinghua09-cell/skillgate) — 技能信任评分引擎
+Each entry below resolves for an anonymous reader and is an artifact you can run, not a
+description of one. / 以下每项对匿名读者可达，且都是可直接运行的工件。
+
+- [claimgate](https://github.com/stevenzhao07/claimgate) — recompute a claim's digest instead of trusting the prose around it
+- [freshness-receipt](https://github.com/stevenzhao07/freshness-receipt) — freshness and revocation receipts, each with a negative control
+- [verdict-record-checker](https://github.com/stevenzhao07/verdict-record-checker) — an independent implementation of `draft-wright-verdict-record-02` §4.1–4.5, with 32 self-tests
+- [delivery-guard](https://github.com/stevenzhao07/delivery-guard) — 18 delivery gates checked before release (one optional; reports N/A offline)
+
+Drafts this kit is written against / 本仓库对照的稿件:
+
+- [draft-zhao-agent-evidence-profile](https://datatracker.ietf.org/doc/draft-zhao-agent-evidence-profile/)
+- [draft-zhao-point-in-time-verdicts](https://datatracker.ietf.org/doc/draft-zhao-point-in-time-verdicts/)
+- [draft-zhao-agent-verdict-record](https://datatracker.ietf.org/doc/draft-zhao-agent-verdict-record/)
+
+*Addresses that do not resolve have been removed rather than left as decoration; if you find a
+link here that fails, that is a defect — open an issue.*
